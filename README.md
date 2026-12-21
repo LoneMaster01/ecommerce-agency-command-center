@@ -82,8 +82,8 @@ VAR PrevWeekROAS =
     )
 RETURN
     DIVIDE( CurrentWeekROAS - PrevWeekROAS, PrevWeekROAS, BLANK() )
-
-    ### Dynamic Client Health Status Badge
+```
+### Dynamic Client Health Status Badge
 Evaluates both target ROAS variance and WoW momentum row-by-row:
 
 ```dax
