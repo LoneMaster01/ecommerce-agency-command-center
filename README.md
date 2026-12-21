@@ -49,7 +49,7 @@ ecommerce-agency-command-center/
 ├── 05_screenshots/     # Before/after and final dashboard page captures
 └── README.md           # Project overview, metrics, and DAX highlights
 
----
+```
 
 ## Data Model & Key Design Decisions
 Built with a relational star-schema layout separating fact and dimension tables (`Fact_AdSpend`, `Fact_Orders`, `Dim_Clients`, `Dim_Date`, and a dedicated `_Measures` table):
